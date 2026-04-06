@@ -1,7 +1,12 @@
 import "./App.css";
+import ParentComponent from "./ParentComponent";
 
 function App() {
-  return <></>;
+  return (
+    <>
+      <ParentComponent />
+    </>
+  );
 }
 
 export default App;
