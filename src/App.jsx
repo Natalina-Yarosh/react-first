@@ -1,7 +1,12 @@
-import "./App.css";
+import './App.css';
+import LifecycleComponent from './LifecycleComponent';
 
 function App() {
-  return <></>;
+  return (
+    <>
+      <LifecycleComponent />
+    </>
+  );
 }
 
 export default App;
